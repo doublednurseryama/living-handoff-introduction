@@ -8,9 +8,15 @@ Git can tell you what changed. The message tells you what someone remembers. You
 
 Living Handoff is an independent, noncommercial research project in **continuity management**. We ask a practical question. What is the smallest record that lets someone else continue the work, understand what remains uncertain and know which actions they can take?
 
-**December 2026 · Project introduction.** This edition contains documentation and a hands-on exercise. The software is under development. There is no installation step or software release here.
+**December 2026 · Project introduction.** This edition contains documentation and two hands-on exercises. The software is under development. There is no installation step or software release here.
 
-[Try the two-minute handoff](HELLO-WORLD.md) · [Read the first field note](journal/01-why.md) · [See what we tested](EXPERIMENTS.md)
+## Try it in two chats
+
+[Start the puzzle night exercise](TRY-IT.md). Have one chat plan an event, change the venue, then see whether a fresh chat can finish the invitation using only a short note and the guide.
+
+For your own work, [copy the text guide](Living-Handoff-Chat-Guide.txt) or [take the one-page PDF](Living-Handoff-Chat-Guide.pdf). Type `lh checkpoint` before leaving. Save the note yourself. Give a new chat the guide and note, then type `lh resume`. These are plain-language requests. No GitHub account or command line is required.
+
+[Try the two-minute paper handoff](HELLO-WORLD.md) · [Read the first field note](journal/01-why.md) · [See what we tested](EXPERIMENTS.md)
 
 ## Why this matters
 
@@ -56,7 +62,7 @@ A careful team can already capture these facts in an issue or a text file. The s
 
 ## How to read the evidence
 
-The exercise and backup story are **fictional**. The field experiences are **owner reports**. The local-model results come from **internal experiments**. The roadmap describes **proposed tests**. A full handoff still awaits independent demonstration.
+The exercises and backup story are **fictional**. The field experiences are **owner reports**. The local-model results come from **internal experiments**. The roadmap describes **proposed tests**. A full handoff still awaits independent demonstration.
 
 ## Help us improve the example
 

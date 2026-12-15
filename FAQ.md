@@ -2,7 +2,7 @@
 
 ## Can I use this today?
 
-You can [try the handoff exercise](HELLO-WORLD.md) and adapt the questions to your own notes. This edition contains no installable software.
+You can [try a two-chat handoff](TRY-IT.md), [use the guide with your own project](Living-Handoff-Chat-Guide.txt) or [work on paper](HELLO-WORLD.md). This edition contains no installable software.
 
 ## Do I need an AI assistant?
 
